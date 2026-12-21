@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "0.21.6"
+  version: "0.21.7"
 
 package:
   name: gedih3
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gedih3/gedih3-${{ version }}.tar.gz
-  sha256: 9f992764fb5de14cd1784ac30c84f99105112f00b4aa1e123c95e83c3e3c05b2
+  sha256: aeaeaf9fe68d544b9be07bb326b7617c5d27fab9a6addf4eac7f13c2064d6f82
 
 build:
   number: 0
